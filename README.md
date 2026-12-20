@@ -259,11 +259,13 @@ The user is of course encouraged to utilize their own visualization pipelines. T
 
 ## References
 
-If using _Hashi_, please cite the following two articles:
+If using _Hashi_, please cite the following articles (the first reference is the algorithm to generate ensembles, while the rest are model calibrations/validations):
 
-1. Soundhararajan Gopi, Akashnathan Aranganathan & Athi N. Naganathan (2019). Thermodynamics and Folding Landscapes of Large Proteins from a Statistical Mechanical Model. Curr. Res. Struct. Biol., 1, 6-12.
+1. Harshavardhan Madhan, Athi N. Naganathan (2026). Hashi: Bridging Statistical Model Derived 1D Microstate Encodings and Protein 3D Structural Ensembles. J. Chem. Inf. Model., 66, 13041–13049.
 
-2. Athi N. Naganathan, Rahul Dani, Soundhararajan Gopi, Akashnathan Aranganathan & Abhishek Narayan (2021). Folding Intermediates, Heterogeneous Native Ensembles and Protein Function. J. Mol. Biol., 433, 167325.
+2. Soundhararajan Gopi, Akashnathan Aranganathan & Athi N. Naganathan (2019). Thermodynamics and Folding Landscapes of Large Proteins from a Statistical Mechanical Model. Curr. Res. Struct. Biol., 1, 6-12.
+
+3. Athi N. Naganathan, Rahul Dani, Soundhararajan Gopi, Akashnathan Aranganathan & Abhishek Narayan (2021). Folding Intermediates, Heterogeneous Native Ensembles and Protein Function. J. Mol. Biol., 433, 167325.
 
 Additional reading and references:
 
